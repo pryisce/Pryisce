@@ -13,9 +13,7 @@ Right now that is **Pryisce BedWars** and **Pryisce Engine**.
 
 **[Download](https://github.com/pryisce/pryisce-downloads/releases/latest/download/Pryisce.exe)** &nbsp;·&nbsp; **[Patch notes](https://github.com/pryisce/pryisce-downloads/releases)** &nbsp;·&nbsp; **[Install](#install)** &nbsp;·&nbsp; **[Is it safe?](#is-it-safe)**
 
-![Pryisce, with BedWars and Engine](docs/home-2027-01-01.png)
-
-<sub>The pictures on this page show the new look. It comes with the next update.</sub>
+![Pryisce, with BedWars and Engine](docs/home-1.2.8.png)
 
 </div>
 
